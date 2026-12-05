@@ -1157,6 +1157,7 @@ extern void Socket_SendTo_icall_m49D4784AA6997F71ABEC3BF64AB3C99C0091C7A0 (void)
 extern void Socket_GetSocketOption_m39C453F9FA4D1EC664C660851CED73271B1162A2 (void);
 extern void Socket_GetSocketOption_obj_internal_m4C9F93DFAFFA423575B95F499101C73702887706 (void);
 extern void Socket_GetSocketOption_obj_icall_mD76ACAAECD10A8482A1781D4B7E8799BA3448A8D (void);
+extern void Socket_SetSocketOption_mE47F5DEEA190E45317AEEE6F1506940CB8E943A1 (void);
 extern void Socket_SetSocketOption_m19085C1856DE21260294680B7725610D71D66A58 (void);
 extern void Socket_SetSocketOption_internal_m18F50199B5C121B6885E3E09926C6020CBE3DD2B (void);
 extern void Socket_SetSocketOption_icall_mA7FFB3A388301384A6A9FA05664B72466F1FB4B0 (void);
@@ -1305,7 +1306,7 @@ extern void WebRequestModuleElementCollection__ctor_m62C156D78336B2E37EA6F10D477
 extern void DiagnosticsConfigurationHandler__ctor_mDFB0000E6218840F66D21BB6C9BF3F647CCBC5A3 (void);
 extern void DiagnosticsConfigurationHandler_Create_mF21B1CC68B87DE078690B2B493FCDC5F728CBAAB (void);
 extern void ThrowStub_ThrowNotSupportedException_m14168B43936EF78B7B8AC08BD815254DAA1D9FA2 (void);
-static Il2CppMethodPointer s_methodPointers[1317] = 
+static Il2CppMethodPointer s_methodPointers[1318] = 
 {
 	OidLookup_ToOid_m084AE2948BA1D784EAC148B97B6D5EF94F0D58B0,
 	OidLookup_ShouldUseCache_mAF605BA00A22EA400B99D24286837F6904C84ED0,
@@ -2474,6 +2475,7 @@ static Il2CppMethodPointer s_methodPointers[1317] =
 	Socket_GetSocketOption_m39C453F9FA4D1EC664C660851CED73271B1162A2,
 	Socket_GetSocketOption_obj_internal_m4C9F93DFAFFA423575B95F499101C73702887706,
 	Socket_GetSocketOption_obj_icall_mD76ACAAECD10A8482A1781D4B7E8799BA3448A8D,
+	Socket_SetSocketOption_mE47F5DEEA190E45317AEEE6F1506940CB8E943A1,
 	Socket_SetSocketOption_m19085C1856DE21260294680B7725610D71D66A58,
 	Socket_SetSocketOption_internal_m18F50199B5C121B6885E3E09926C6020CBE3DD2B,
 	Socket_SetSocketOption_icall_mA7FFB3A388301384A6A9FA05664B72466F1FB4B0,
@@ -2650,7 +2652,7 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[11] =
 	{ 0x06000413, sockaddr_dl_Read_mDC10B6C37566A8906612D78DABE860CD583BD3F2_AdjustorThunk },
 	{ 0x06000414, sockaddr_dl_Read_m2B3FB2326EFF62F20B88181102781DDA4E7A1450_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[1317] = 
+static const int32_t s_InvokerIndices[1318] = 
 {
 	2348,
 	2829,
@@ -3819,6 +3821,7 @@ static const int32_t s_InvokerIndices[1317] =
 	701,
 	1977,
 	1973,
+	511,
 	513,
 	1795,
 	1788,
@@ -4037,7 +4040,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_System_CodeGenModule;
 const Il2CppCodeGenModule g_System_CodeGenModule = 
 {
 	"System.dll",
-	1317,
+	1318,
 	s_methodPointers,
 	11,
 	s_adjustorThunks,

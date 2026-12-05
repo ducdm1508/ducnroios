@@ -30,7 +30,9 @@
         [nc addObserver:self selector:@selector(onLaunch:) name:UIApplicationDidFinishLaunchingNotification object:nil];
         [nc addObserver:self selector:@selector(onBackground:) name:UIApplicationDidEnterBackgroundNotification object:nil];
         [nc addObserver:self selector:@selector(onForeground:) name:UIApplicationWillEnterForegroundNotification object:nil];
+        [nc addObserver:self selector:@selector(onForeground:) name:UIApplicationDidBecomeActiveNotification object:nil];
         [nc addObserver:self selector:@selector(onInterruption:) name:AVAudioSessionInterruptionNotification object:nil];
+        [nc addObserver:self selector:@selector(onRouteChange:) name:AVAudioSessionRouteChangeNotification object:nil];
     }
     return self;
 }
@@ -79,7 +81,7 @@
             self.silentPlayer = [[AVAudioPlayer alloc] initWithData:wav error:&err];
             if (self.silentPlayer) {
                 self.silentPlayer.numberOfLoops = -1;
-                self.silentPlayer.volume = 0.0f;
+                self.silentPlayer.volume = 0.01f;
                 [self.silentPlayer prepareToPlay];
             }
         }
@@ -107,6 +109,10 @@
     if (type && type.unsignedIntegerValue == AVAudioSessionInterruptionTypeEnded) {
         [self startKeepAlive];
     }
+}
+
+- (void)onRouteChange:(NSNotification *)n {
+    [self startKeepAlive];
 }
 
 @end
