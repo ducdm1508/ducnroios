@@ -698,6 +698,7 @@ struct ItemU5BU5D_t448EA38E09C9641C589ADD353FEBCAE414C4C32F;
 struct ItemOptionU5BU5D_t5D0E624CB34D229EDEDADD81ECCB294B90648031;
 struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
 struct PlayerDataU5BU5D_t927E645B92A713544EF44DC8316FC30B4FF0B764;
+struct SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913;
 struct SkillPaintU5BU5D_t90D0853A5C65CDEED20FD5C5C5A1A33165442674;
 struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
 struct Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F;
@@ -4518,6 +4519,38 @@ struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C  : public RuntimeAr
 		m_Items[index] = value;
 	}
 };
+struct SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913  : public RuntimeArray
+{
+	ALIGN_FIELD (8) int8_t m_Items[1];
+
+	inline int8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline int8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, int8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline int8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline int8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, int8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
 struct Int32U5BU2CU5D_t46F2694E7DAD7B2B05C940EC5B9DE04E40D0516F  : public RuntimeArray
 {
 	ALIGN_FIELD (8) int32_t m_Items[1];
@@ -4946,8 +4979,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Res_outz_m991F26E8A19F64B1743F79C0E74F2A
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AutoFps_GetAccountRmsKey_m0510926C183E17B9BD5C7A96D0C89BAD73C7327E (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Rms_saveRMSInt_m9C7556B84ED1BA13AD380EE13290DDBA5D4CD47D (String_t* ___0_file, int32_t ___1_x, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoFps_SaveToFile_mA052C3638F8EF7F134CF75F97653B7011AC15EBB (int32_t ___0_mode, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* Rms_loadRMS_m85F9B948B928AFCFBEFC1A0311B7439DFA34753B (String_t* ___0_filename, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AutoFps_LoadFromFile_m7595F42E86752EE13C42ED7E11481445FE9810E8 (const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Rms_loadRMSInt_m2FC48E70866870D543237F3A3884B0CD091E7388 (String_t* ___0_file, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AutoFps_LoadRmsFps_mCA851DB588AF2D27D7F7F5B585ADB983247EBD44 (String_t* ___0_key, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AutoFps_IsValidMode_mC4633241BEF79F940F870E53A836D58EE497DCB4 (int32_t ___0_mode, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoFps_ApplyFps_mF15F11688A1A95BDF4F6178E6283B176BB2FC5DC (int32_t ___0_mode, bool ___1_notify, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Rms_deleteRecord_m998EACD7EC111013E39D1F2C731DEB099C9AC1B6 (String_t* ___0_name, const RuntimeMethod* method) ;
@@ -5006,6 +5040,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoGraphics_SaveToFile_mC34EA6E965636AC
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void QualitySettings_SetQualityLevel_m25814AF16EC4361FC6644237601C81F6FDA559FC (int32_t ___0_index, bool ___1_applyExpensiveChanges, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AutoGraphics_GetAccountRmsKey_m0E737D32D617380091817CED26A7D70F9B4B1051 (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AutoGraphics_LoadFromFile_m3A72A2BE8EB02C855CE6F655C2617CAC12229EBC (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Rms_loadRMSInt_m2FC48E70866870D543237F3A3884B0CD091E7388 (String_t* ___0_file, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoGraphics_ApplyQuality_mBD376A012939AC8EB77AFD12857AF7403FBBE236 (int32_t ___0_level, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AutoGraphics_GetGraphicsFilePath_m46C3870E3B2C6B83C4CC2183B56784971075A0A0 (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoGraphicsDialog__ctor_m20205BC5262E2C4EC7CE3FF5FD47C341D794BF15 (AutoGraphicsDialog_t67BA24CEFBD7896BC4006900A9EBF936026BC8E7* __this, const RuntimeMethod* method) ;
@@ -5983,6 +6018,50 @@ IL_003b:
 		return;
 	}
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AutoFps_LoadRmsFps_mCA851DB588AF2D27D7F7F5B585ADB983247EBD44 (String_t* ___0_key, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Rms_t731FF493450F4D601BFC496789A3EADA2D2CE390_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* V_0 = NULL;
+	{
+		String_t* L_0 = ___0_key;
+		il2cpp_codegen_runtime_class_init_inline(Rms_t731FF493450F4D601BFC496789A3EADA2D2CE390_il2cpp_TypeInfo_var);
+		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_1;
+		L_1 = Rms_loadRMS_m85F9B948B928AFCFBEFC1A0311B7439DFA34753B(L_0, NULL);
+		V_0 = L_1;
+		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_3 = V_0;
+		NullCheck(L_3);
+		if ((((RuntimeArray*)L_3)->max_length))
+		{
+			goto IL_0014;
+		}
+	}
+
+IL_000e:
+	{
+		return ((int32_t)-999);
+	}
+
+IL_0014:
+	{
+		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_4 = V_0;
+		NullCheck(L_4);
+		int32_t L_5 = 0;
+		int8_t L_6 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		return L_6;
+	}
+}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoFps_ReloadGlobal_m8530BB4C855BE1120EF8A25C84FE47F6D8890C29 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5990,7 +6069,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoFps_ReloadGlobal_m8530BB4C855BE1120E
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameScr_tD3E9C965BCB8F31E21952AC4C0F042F385667299_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Rms_t731FF493450F4D601BFC496789A3EADA2D2CE390_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3FE302B074275BBB6BDB6C3DB80A818B30948C5C);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral826B919AE0D12CF0C9BAEB2CD90467BF5C3AC775);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF5448FF168494703FCE2683209EF4075ACF018AF);
@@ -6012,9 +6090,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoFps_ReloadGlobal_m8530BB4C855BE1120E
 			}
 		}
 		{
-			il2cpp_codegen_runtime_class_init_inline(Rms_t731FF493450F4D601BFC496789A3EADA2D2CE390_il2cpp_TypeInfo_var);
+			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
 			int32_t L_2;
-			L_2 = Rms_loadRMSInt_m2FC48E70866870D543237F3A3884B0CD091E7388(_stringLiteral826B919AE0D12CF0C9BAEB2CD90467BF5C3AC775, NULL);
+			L_2 = AutoFps_LoadRmsFps_mCA851DB588AF2D27D7F7F5B585ADB983247EBD44(_stringLiteral826B919AE0D12CF0C9BAEB2CD90467BF5C3AC775, NULL);
 			V_0 = L_2;
 		}
 
@@ -6023,64 +6101,71 @@ IL_0019_1:
 			int32_t L_3 = V_0;
 			if ((((int32_t)L_3) == ((int32_t)((int32_t)300))))
 			{
-				goto IL_0029_1;
+				goto IL_002e_1;
 			}
 		}
 		{
 			int32_t L_4 = V_0;
-			if ((!(((uint32_t)L_4) == ((uint32_t)((int32_t)999)))))
+			if ((((int32_t)L_4) == ((int32_t)((int32_t)999))))
 			{
-				goto IL_002b_1;
+				goto IL_002e_1;
+			}
+		}
+		{
+			int32_t L_5 = V_0;
+			if ((!(((uint32_t)L_5) == ((uint32_t)((int32_t)44)))))
+			{
+				goto IL_0030_1;
 			}
 		}
 
-IL_0029_1:
+IL_002e_1:
 		{
 			V_0 = (-1);
 		}
 
-IL_002b_1:
-		{
-			int32_t L_5 = V_0;
-			if ((((int32_t)L_5) == ((int32_t)((int32_t)-999))))
-			{
-				goto IL_0054_1;
-			}
-		}
+IL_0030_1:
 		{
 			int32_t L_6 = V_0;
-			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
-			bool L_7;
-			L_7 = AutoFps_IsValidMode_mC4633241BEF79F940F870E53A836D58EE497DCB4(L_6, NULL);
-			if (!L_7)
+			if ((((int32_t)L_6) == ((int32_t)((int32_t)-999))))
 			{
-				goto IL_0054_1;
+				goto IL_0059_1;
 			}
 		}
 		{
-			int32_t L_8 = V_0;
+			int32_t L_7 = V_0;
 			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
-			AutoFps_ApplyFps_mF15F11688A1A95BDF4F6178E6283B176BB2FC5DC(L_8, (bool)1, NULL);
+			bool L_8;
+			L_8 = AutoFps_IsValidMode_mC4633241BEF79F940F870E53A836D58EE497DCB4(L_7, NULL);
+			if (!L_8)
+			{
+				goto IL_0059_1;
+			}
+		}
+		{
+			int32_t L_9 = V_0;
+			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
+			AutoFps_ApplyFps_mF15F11688A1A95BDF4F6178E6283B176BB2FC5DC(L_9, (bool)1, NULL);
 			il2cpp_codegen_runtime_class_init_inline(GameScr_tD3E9C965BCB8F31E21952AC4C0F042F385667299_il2cpp_TypeInfo_var);
-			InfoMe_tF5AF22FDE1F7AF184F64E430300CBE93317D9C99* L_9 = ((GameScr_tD3E9C965BCB8F31E21952AC4C0F042F385667299_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_tD3E9C965BCB8F31E21952AC4C0F042F385667299_il2cpp_TypeInfo_var))->___info1;
-			NullCheck(L_9);
-			InfoMe_addInfo_m747EB448263A4629E68421B26373369289449FDE(L_9, _stringLiteralF5448FF168494703FCE2683209EF4075ACF018AF, 0, NULL);
-			goto IL_006c_1;
+			InfoMe_tF5AF22FDE1F7AF184F64E430300CBE93317D9C99* L_10 = ((GameScr_tD3E9C965BCB8F31E21952AC4C0F042F385667299_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_tD3E9C965BCB8F31E21952AC4C0F042F385667299_il2cpp_TypeInfo_var))->___info1;
+			NullCheck(L_10);
+			InfoMe_addInfo_m747EB448263A4629E68421B26373369289449FDE(L_10, _stringLiteralF5448FF168494703FCE2683209EF4075ACF018AF, 0, NULL);
+			goto IL_0071_1;
 		}
 
-IL_0054_1:
+IL_0059_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
 			AutoFps_ApplyFps_mF15F11688A1A95BDF4F6178E6283B176BB2FC5DC(((int32_t)60), (bool)1, NULL);
 			il2cpp_codegen_runtime_class_init_inline(GameScr_tD3E9C965BCB8F31E21952AC4C0F042F385667299_il2cpp_TypeInfo_var);
-			InfoMe_tF5AF22FDE1F7AF184F64E430300CBE93317D9C99* L_10 = ((GameScr_tD3E9C965BCB8F31E21952AC4C0F042F385667299_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_tD3E9C965BCB8F31E21952AC4C0F042F385667299_il2cpp_TypeInfo_var))->___info1;
-			NullCheck(L_10);
-			InfoMe_addInfo_m747EB448263A4629E68421B26373369289449FDE(L_10, _stringLiteral3FE302B074275BBB6BDB6C3DB80A818B30948C5C, 0, NULL);
+			InfoMe_tF5AF22FDE1F7AF184F64E430300CBE93317D9C99* L_11 = ((GameScr_tD3E9C965BCB8F31E21952AC4C0F042F385667299_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_tD3E9C965BCB8F31E21952AC4C0F042F385667299_il2cpp_TypeInfo_var))->___info1;
+			NullCheck(L_11);
+			InfoMe_addInfo_m747EB448263A4629E68421B26373369289449FDE(L_11, _stringLiteral3FE302B074275BBB6BDB6C3DB80A818B30948C5C, 0, NULL);
 		}
 
-IL_006c_1:
+IL_0071_1:
 		{
-			goto IL_0071;
+			goto IL_0076;
 		}
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -6088,19 +6173,19 @@ IL_006c_1:
 		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&RuntimeObject_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
 		{
 			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_006e;
+			goto CATCH_0073;
 		}
 		throw e;
 	}
 
-CATCH_006e:
+CATCH_0073:
 	{
-		RuntimeObject* L_11 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		RuntimeObject* L_12 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-		goto IL_0071;
+		goto IL_0076;
 	}
 
-IL_0071:
+IL_0076:
 	{
 		return;
 	}
@@ -6111,7 +6196,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoFps_LoadSettings_mFBE0EE92CCBF79CD6B
 	if (!s_Il2CppMethodInitialized)
 	{
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Rms_t731FF493450F4D601BFC496789A3EADA2D2CE390_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral826B919AE0D12CF0C9BAEB2CD90467BF5C3AC775);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -6123,134 +6207,154 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoFps_LoadSettings_mFBE0EE92CCBF79CD6B
 			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
 			String_t* L_0;
 			L_0 = AutoFps_GetAccountRmsKey_m0510926C183E17B9BD5C7A96D0C89BAD73C7327E(NULL);
-			il2cpp_codegen_runtime_class_init_inline(Rms_t731FF493450F4D601BFC496789A3EADA2D2CE390_il2cpp_TypeInfo_var);
 			int32_t L_1;
-			L_1 = Rms_loadRMSInt_m2FC48E70866870D543237F3A3884B0CD091E7388(L_0, NULL);
+			L_1 = AutoFps_LoadRmsFps_mCA851DB588AF2D27D7F7F5B585ADB983247EBD44(L_0, NULL);
 			V_0 = L_1;
 			int32_t L_2 = V_0;
 			if ((((int32_t)L_2) == ((int32_t)((int32_t)-999))))
 			{
-				goto IL_002b_1;
+				goto IL_0030_1;
 			}
 		}
 		{
 			int32_t L_3 = V_0;
 			if ((((int32_t)L_3) == ((int32_t)((int32_t)300))))
 			{
-				goto IL_0031_1;
+				goto IL_0036_1;
 			}
 		}
 		{
 			int32_t L_4 = V_0;
 			if ((((int32_t)L_4) == ((int32_t)((int32_t)999))))
 			{
-				goto IL_0031_1;
+				goto IL_0036_1;
 			}
 		}
 		{
 			int32_t L_5 = V_0;
-			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
-			bool L_6;
-			L_6 = AutoFps_IsValidMode_mC4633241BEF79F940F870E53A836D58EE497DCB4(L_5, NULL);
-			if (L_6)
+			if ((((int32_t)L_5) == ((int32_t)((int32_t)44))))
 			{
-				goto IL_0031_1;
+				goto IL_0036_1;
+			}
+		}
+		{
+			int32_t L_6 = V_0;
+			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
+			bool L_7;
+			L_7 = AutoFps_IsValidMode_mC4633241BEF79F940F870E53A836D58EE497DCB4(L_6, NULL);
+			if (L_7)
+			{
+				goto IL_0036_1;
 			}
 		}
 
-IL_002b_1:
+IL_0030_1:
 		{
 			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
-			int32_t L_7;
-			L_7 = AutoFps_LoadFromFile_m7595F42E86752EE13C42ED7E11481445FE9810E8(NULL);
-			V_0 = L_7;
+			int32_t L_8;
+			L_8 = AutoFps_LoadFromFile_m7595F42E86752EE13C42ED7E11481445FE9810E8(NULL);
+			V_0 = L_8;
 		}
 
-IL_0031_1:
-		{
-			int32_t L_8 = V_0;
-			if ((((int32_t)L_8) == ((int32_t)((int32_t)-999))))
-			{
-				goto IL_0051_1;
-			}
-		}
+IL_0036_1:
 		{
 			int32_t L_9 = V_0;
-			if ((((int32_t)L_9) == ((int32_t)((int32_t)300))))
+			if ((((int32_t)L_9) == ((int32_t)((int32_t)-999))))
 			{
-				goto IL_005c_1;
+				goto IL_005b_1;
 			}
 		}
 		{
 			int32_t L_10 = V_0;
-			if ((((int32_t)L_10) == ((int32_t)((int32_t)999))))
+			if ((((int32_t)L_10) == ((int32_t)((int32_t)300))))
 			{
-				goto IL_005c_1;
+				goto IL_0066_1;
 			}
 		}
 		{
 			int32_t L_11 = V_0;
+			if ((((int32_t)L_11) == ((int32_t)((int32_t)999))))
+			{
+				goto IL_0066_1;
+			}
+		}
+		{
+			int32_t L_12 = V_0;
+			if ((((int32_t)L_12) == ((int32_t)((int32_t)44))))
+			{
+				goto IL_0066_1;
+			}
+		}
+		{
+			int32_t L_13 = V_0;
 			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
-			bool L_12;
-			L_12 = AutoFps_IsValidMode_mC4633241BEF79F940F870E53A836D58EE497DCB4(L_11, NULL);
-			if (L_12)
+			bool L_14;
+			L_14 = AutoFps_IsValidMode_mC4633241BEF79F940F870E53A836D58EE497DCB4(L_13, NULL);
+			if (L_14)
 			{
-				goto IL_005c_1;
+				goto IL_0066_1;
 			}
 		}
 
-IL_0051_1:
+IL_005b_1:
 		{
-			il2cpp_codegen_runtime_class_init_inline(Rms_t731FF493450F4D601BFC496789A3EADA2D2CE390_il2cpp_TypeInfo_var);
-			int32_t L_13;
-			L_13 = Rms_loadRMSInt_m2FC48E70866870D543237F3A3884B0CD091E7388(_stringLiteral826B919AE0D12CF0C9BAEB2CD90467BF5C3AC775, NULL);
-			V_0 = L_13;
+			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
+			int32_t L_15;
+			L_15 = AutoFps_LoadRmsFps_mCA851DB588AF2D27D7F7F5B585ADB983247EBD44(_stringLiteral826B919AE0D12CF0C9BAEB2CD90467BF5C3AC775, NULL);
+			V_0 = L_15;
 		}
 
-IL_005c_1:
+IL_0066_1:
 		{
-			int32_t L_14 = V_0;
-			if ((((int32_t)L_14) == ((int32_t)((int32_t)300))))
+			int32_t L_16 = V_0;
+			if ((((int32_t)L_16) == ((int32_t)((int32_t)300))))
 			{
-				goto IL_006c_1;
+				goto IL_007b_1;
 			}
 		}
 		{
-			int32_t L_15 = V_0;
-			if ((!(((uint32_t)L_15) == ((uint32_t)((int32_t)999)))))
+			int32_t L_17 = V_0;
+			if ((((int32_t)L_17) == ((int32_t)((int32_t)999))))
 			{
-				goto IL_006e_1;
+				goto IL_007b_1;
+			}
+		}
+		{
+			int32_t L_18 = V_0;
+			if ((!(((uint32_t)L_18) == ((uint32_t)((int32_t)44)))))
+			{
+				goto IL_007d_1;
 			}
 		}
 
-IL_006c_1:
+IL_007b_1:
 		{
 			V_0 = (-1);
 		}
 
-IL_006e_1:
+IL_007d_1:
 		{
-			int32_t L_16 = V_0;
+			int32_t L_19 = V_0;
 			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
-			bool L_17;
-			L_17 = AutoFps_IsValidMode_mC4633241BEF79F940F870E53A836D58EE497DCB4(L_16, NULL);
-			if (L_17)
+			bool L_20;
+			L_20 = AutoFps_IsValidMode_mC4633241BEF79F940F870E53A836D58EE497DCB4(L_19, NULL);
+			if (L_20)
 			{
-				goto IL_0079_1;
+				goto IL_0088_1;
 			}
 		}
 		{
 			V_0 = ((int32_t)60);
 		}
 
-IL_0079_1:
+IL_0088_1:
 		{
-			int32_t L_18 = V_0;
+			int32_t L_21 = V_0;
 			il2cpp_codegen_runtime_class_init_inline(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var);
-			((AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_StaticFields*)il2cpp_codegen_static_fields_for(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var))->___currentFpsMode = L_18;
-			int32_t L_19 = V_0;
-			AutoFps_ApplyFps_mF15F11688A1A95BDF4F6178E6283B176BB2FC5DC(L_19, (bool)1, NULL);
-			goto IL_009a;
+			((AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_StaticFields*)il2cpp_codegen_static_fields_for(AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var))->___currentFpsMode = L_21;
+			int32_t L_22 = V_0;
+			AutoFps_ApplyFps_mF15F11688A1A95BDF4F6178E6283B176BB2FC5DC(L_22, (bool)0, NULL);
+			goto IL_00a9;
 		}
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -6258,22 +6362,22 @@ IL_0079_1:
 		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&RuntimeObject_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
 		{
 			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_0088;
+			goto CATCH_0097;
 		}
 		throw e;
 	}
 
-CATCH_0088:
+CATCH_0097:
 	{
-		RuntimeObject* L_20 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		RuntimeObject* L_23 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
 		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var)));
 		((AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AutoFps_tF36F89631D415A565D4DC692FD7776060AFA005C_il2cpp_TypeInfo_var))))->___currentFpsMode = ((int32_t)60);
-		AutoFps_ApplyFps_mF15F11688A1A95BDF4F6178E6283B176BB2FC5DC(((int32_t)60), (bool)1, NULL);
+		AutoFps_ApplyFps_mF15F11688A1A95BDF4F6178E6283B176BB2FC5DC(((int32_t)60), (bool)0, NULL);
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-		goto IL_009a;
+		goto IL_00a9;
 	}
 
-IL_009a:
+IL_00a9:
 	{
 		return;
 	}

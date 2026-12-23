@@ -51439,6 +51439,9 @@ struct AutoSpecial_tD4F508F8334B680D45F3424E47B2EB23D6B2F6C7_StaticFields
 	int64_t ___lastSellGoldMs;
 	int64_t ___lastX7Ms;
 	int64_t ___lastAttackCharMs;
+	int64_t ___lastYardratMs;
+	int32_t ___yardratIndex;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___yardratTargetIds;
 	int64_t ___lastCharHP;
 	bool ___initialized;
 };
@@ -51463,6 +51466,9 @@ struct AutoSpecial_tF4DBE883BB0153011AAB257F40190BDE45ABF1C0_StaticFields
 	int64_t ___lastSellGoldMs;
 	int64_t ___lastX7Ms;
 	int64_t ___lastAttackCharMs;
+	int64_t ___lastYardratMs;
+	int32_t ___yardratIndex;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___yardratTargetIds;
 	int64_t ___lastCharHP;
 	bool ___initialized;
 };
@@ -51487,6 +51493,9 @@ struct AutoSpecial_tBD88F5C9CBD7BC143702AF9DD5C2723FACD937AD_StaticFields
 	int64_t ___lastSellGoldMs;
 	int64_t ___lastX7Ms;
 	int64_t ___lastAttackCharMs;
+	int64_t ___lastYardratMs;
+	int32_t ___yardratIndex;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___yardratTargetIds;
 	int64_t ___lastCharHP;
 	bool ___initialized;
 };
@@ -51511,6 +51520,9 @@ struct AutoSpecial_t681308AE7ABDF2A54A45325FBBB16E2D3F3C3421_StaticFields
 	int64_t ___lastSellGoldMs;
 	int64_t ___lastX7Ms;
 	int64_t ___lastAttackCharMs;
+	int64_t ___lastYardratMs;
+	int32_t ___yardratIndex;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___yardratTargetIds;
 	int64_t ___lastCharHP;
 	bool ___initialized;
 };
@@ -51535,6 +51547,9 @@ struct AutoSpecial_tE6F65ECECE30686702CAB67F2DC115346860A7A0_StaticFields
 	int64_t ___lastSellGoldMs;
 	int64_t ___lastX7Ms;
 	int64_t ___lastAttackCharMs;
+	int64_t ___lastYardratMs;
+	int32_t ___yardratIndex;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___yardratTargetIds;
 	int64_t ___lastCharHP;
 	bool ___initialized;
 };
@@ -51559,6 +51574,9 @@ struct AutoSpecial_t3DE50BB35824F024003590C29640AAF376BB0C9D_StaticFields
 	int64_t ___lastSellGoldMs;
 	int64_t ___lastX7Ms;
 	int64_t ___lastAttackCharMs;
+	int64_t ___lastYardratMs;
+	int32_t ___yardratIndex;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___yardratTargetIds;
 	int64_t ___lastCharHP;
 	bool ___initialized;
 };

@@ -13498,7 +13498,7 @@ IL_2a21_2:
 					il2cpp_codegen_runtime_class_init_inline(Controller_t468AE08D4D3F434555BA9DA0130B8AAD8382D855_il2cpp_TypeInfo_var);
 					((Controller_t468AE08D4D3F434555BA9DA0130B8AAD8382D855_StaticFields*)il2cpp_codegen_static_fields_for(Controller_t468AE08D4D3F434555BA9DA0130B8AAD8382D855_il2cpp_TypeInfo_var))->___isStopReadMessage = (bool)1;
 					il2cpp_codegen_runtime_class_init_inline(GameScr_t63B7FC1D1B33A72EE9EDC5FE114151D4CE691653_il2cpp_TypeInfo_var);
-					((GameScr_t63B7FC1D1B33A72EE9EDC5FE114151D4CE691653_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t63B7FC1D1B33A72EE9EDC5FE114151D4CE691653_il2cpp_TypeInfo_var))->___lockTick = ((int32_t)500);
+					((GameScr_t63B7FC1D1B33A72EE9EDC5FE114151D4CE691653_StaticFields*)il2cpp_codegen_static_fields_for(GameScr_t63B7FC1D1B33A72EE9EDC5FE114151D4CE691653_il2cpp_TypeInfo_var))->___lockTick = ((int32_t)1200);
 					GameScr_t63B7FC1D1B33A72EE9EDC5FE114151D4CE691653* L_1743;
 					L_1743 = GameScr_gI_m70DC11F08CD52627F4C05B5B3E746FA47687339C(NULL);
 					NullCheck(L_1743);
